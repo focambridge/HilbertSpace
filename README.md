@@ -1,4 +1,4 @@
-# Greedy Approximation Algorithms: PGA, OGA, RGA
+# HilbertSpace: Greedy Approximation Algorithms (PGA, OGA, RGA)
 
 A small, self-contained, self-explaining implementation of three classic
 greedy approximation algorithms — **Pure Greedy (PGA)**, **Orthogonal
@@ -126,19 +126,17 @@ replaced by "feature," "weak learner," or "training example":
 
 ## Repository contents
 
-This lives in its own subfolder if your repo hosts multiple projects:
-
 ```
-your-repo/
-└── greedy-approximation/
-    ├── README.md
-    ├── greedy_algorithms.py     # core implementation + self-contained explainer
-    ├── visualize.py              # generates comparison plots (imports from above)
-    ├── fig1_convergence.png      # error vs. number of terms, log scale
-    ├── fig2_reconstructions.png  # reconstructed trajectory vs. target at checkpoints
-    ├── fig3_atom_picks.png       # which atoms each algorithm picked, and their weights
-    ├── algorithm_comparison.png  # conceptual diagram: weights across PGA/OGA/RGA
-    └── pullthrough_chain.png     # conceptual diagram: Hilbert space -> ML -> prediction
+HilbertSpace/
+├── README.md
+├── LICENSE
+├── greedy_algorithms.py      # core implementation + self-contained explainer
+├── visualize.py              # generates comparison plots (imports from above)
+├── fig1_convergence.png      # error vs. number of terms, log scale
+├── fig2_reconstructions.png  # reconstructed trajectory vs. target at checkpoints
+├── fig3_atom_picks.png       # which atoms each algorithm picked, and their weights
+├── algorithm_comparison.png  # conceptual diagram: weights across PGA/OGA/RGA
+└── pullthrough_chain.png     # conceptual diagram: Hilbert space -> ML -> prediction
 ```
 
 ---
@@ -199,3 +197,9 @@ python3 -c "import numpy; numpy.show_config()"
   frequencies, or phases.
 - `make_target()`: change what "true" combination of atoms (plus noise)
   the synthetic flight is built from.
+
+---
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
